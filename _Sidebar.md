@@ -1,5 +1,5 @@
 ### About
-* [What is BeHe Keyboard?](#)
+* [What is BeHe Keyboard?](https://github.com/VladThodo/behe-keyboard/wiki/What-is-BeHe-Keyboard%3F)
 * [Features](#)
 * [Planned features](#)
 
