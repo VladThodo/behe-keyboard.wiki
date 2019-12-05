@@ -9,3 +9,8 @@
 
 ### Contributing
 * [General rules](https://github.com/VladThodo/behe-keyboard/wiki/General-rules)
+* [Building the project](#)
+* [Code](#)
+* [Translations](#)
+* [Themes](#)
+
