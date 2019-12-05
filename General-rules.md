@@ -1,5 +1,3 @@
-# General rules for contributing
-
 For information about cloning, building the project and sending a pull request please check out [this page.](#)
 
 This is an open-source project on which anybody, from anywhere in the world, can contribute. That means different people with different levels of knowledge and experience, so communication is key. Please use your common-sense and be patient and polite with everybody. 
