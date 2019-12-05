@@ -8,4 +8,4 @@
 * [Issue reporting guidelines](#)
 
 ### Contributing
-* [General rules](#)
+* [General rules](https://github.com/VladThodo/behe-keyboard/wiki/General-rules)
