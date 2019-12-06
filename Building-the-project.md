@@ -11,7 +11,7 @@ I work on Linux (Ubuntu 18.04) and for everything related about writing this app
    
    ![](https://github.com/VladThodo/behe-keyboard/blob/gh-pages/androids.png)
 
-    If so, then click on `Check out project from version control` and select Git. Then you'll be prompted with this dialog:
+    If so, then click on `Check out project from version control` and select Git. You'll be prompted with this dialog:
 
    ![](https://github.com/VladThodo/behe-keyboard/blob/gh-pages/clone.png)
    
