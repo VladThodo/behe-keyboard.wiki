@@ -4,7 +4,7 @@ I work on Linux (Ubuntu 18.04) and for everything related about writing this app
 
 ***
 
-**Prerequisites:** make sure you have [Android Studio](https://developer.android.com/studio) installed with the latest build tools (BeHe is currently being built with API 29) and the latest version of the Gradle plug-in (BeHe is using version 3.5.1). 
+**Prerequisites:** make sure you have [Android Studio](https://developer.android.com/studio) installed along with the latest build tools (BeHe is currently being built with API 29) and the latest version of the Gradle plug-in (BeHe is using version 3.5.1). 
 * **Step 1** - Open Android Studio (and get a fire extinguisher 'cause your CPU is about to get hot lol)
 * **Step 2** - If this is your first time running Android Studio or you haven't opened any projects yet, then you'll be greeted with this page:
 
