@@ -1,4 +1,4 @@
-I work on Linux (Ubuntu 18.04) and for everything related about writing this app I use Android Studio. You can use Android Studio to clone, download and build the source or you can do it manually as described below.
+I work on Linux (Ubuntu 18.04) and for everything related with writing this app I use Android Studio. You can use Android Studio to clone, download and build the source or you can do it manually as described below.
 
 ### Building with Android Studio
 
